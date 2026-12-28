@@ -1,4 +1,5 @@
 import { SOCIALS } from "../data.js";
+import { PHOTO } from "../photo.js";
 
 export default function Hero() {
   return (
@@ -21,10 +22,10 @@ export default function Hero() {
       </div>
       <div className="portrait">
         <img
-          src="/sujitha.jpg"
+          src={PHOTO}
           alt="Sujitha R"
-          width="720"
-          height="960"
+          width="400"
+          height="540"
           loading="eager"
           decoding="async"
         />
