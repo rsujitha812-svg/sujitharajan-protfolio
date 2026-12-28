@@ -1,73 +1,20 @@
 # Sujitha R — Portfolio
 
-Modern dark-themed developer portfolio for **Sujitha R**, 2nd-year B.E. CSE (AIML) student.
+Modern, responsive portfolio built with Vite + React.
 
-**Live design features**
-- Terminal / build-log motif throughout
-- Smooth reveal animations & micro-interactions
-- Fully responsive (mobile-first)
-- Accessible focus states
-- Glassmorphism cards + gradient accents
+**Live:** [sujitha-r.vercel.app](https://sujitha-r.vercel.app)
 
-## Tech Stack
+## Projects
 
-- React 18
-- Vite
-- Lucide React icons
-- Custom CSS (no Tailwind dependency)
+### Python CLI
+- [Expense Tracker](https://github.com/rsujitha812-svg/expense-tracker)
+- [Task Manager CLI](https://github.com/rsujitha812-svg/task-manager-cli)
+- [File Organizer](https://github.com/rsujitha812-svg/file-organizer)
 
-## Getting Started
+### Web Apps (live)
+- [QuickNotes](https://quicknotes-sujitha.vercel.app) — notes with localStorage
+- [Pomodoro Focus](https://pomodoro-sujitha.vercel.app) — timer with sessions
+- [LinkVault](https://linkvault-sujitha.vercel.app) — bookmark manager
 
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
-```
-
-## Deploy
-
-### Vercel (recommended)
-1. Push this repo to GitHub
-2. Import the project in [Vercel](https://vercel.com)
-3. Deploy — no extra config needed
-
-### Netlify
-- Build command: `npm run build`
-- Publish directory: `dist`
-
-## Customize
-
-Open `src/App.jsx` and update:
-
-| Section | What to change |
-|---------|----------------|
-| `SOCIALS` | Real GitHub, LinkedIn, LeetCode, email |
-| `PROJECTS` | Title, description, tech, GitHub/demo links |
-| `CERTIFICATIONS` | Real certificate links |
-| Resume button | Point `href` to your PDF in `/public` |
-
-## Project Structure
-
-```
-sujitha-portfolio/
-├── index.html
-├── package.json
-├── vite.config.js
-├── public/
-│   └── favicon.svg
-└── src/
-    ├── main.jsx
-    └── App.jsx          # All components live here (easy to split later)
-```
-
----
-
-Built with care for a clean, professional first impression.
+## Stack
+Vite · React 18 · Lucide icons · Custom CSS (glass / terminal aesthetic)
