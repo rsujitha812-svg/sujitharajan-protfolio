@@ -1,7 +1,9 @@
+import { useState } from "react";
 import { SOCIALS } from "../data.js";
-import { PHOTO } from "../photo.js";
 
 export default function Hero() {
+  const [ok, setOk] = useState(true);
+
   return (
     <section id="home" className="wrap hero">
       <h1>
@@ -21,14 +23,21 @@ export default function Hero() {
         </a>
       </div>
       <div className="portrait">
-        <img
-          src={PHOTO}
-          alt="Sujitha R"
-          width="400"
-          height="540"
-          loading="eager"
-          decoding="async"
-        />
+        {ok ? (
+          <img
+            src="/sujitha.jpg"
+            alt="Sujitha R"
+            width="720"
+            height="960"
+            loading="eager"
+            decoding="async"
+            onError={() => setOk(false)}
+          />
+        ) : (
+          <div className="avatar-fallback" aria-hidden="true">
+            SR
+          </div>
+        )}
       </div>
     </section>
   );
