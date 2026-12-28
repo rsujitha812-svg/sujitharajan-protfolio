@@ -1,23 +1,25 @@
-import React from "react";
-import { GLOBAL_STYLES } from "./theme.js";
-import { BackgroundFX, Navbar, Hero, About, Skills, Projects, Education, Achievements, Contact, Footer } from "./components.jsx";
+import Navbar from "./components/Navbar.jsx";
+import Hero from "./components/Hero.jsx";
+import Projects from "./components/Projects.jsx";
+import Skills from "./components/Skills.jsx";
+import Education from "./components/Education.jsx";
+import Contact from "./components/Contact.jsx";
+import Footer from "./components/Footer.jsx";
+import "./styles.css";
 
-export default function Portfolio() {
+export default function App() {
   return (
-    <div className="sr-root">
-      <style>{GLOBAL_STYLES}</style>
-      <BackgroundFX />
+    <>
+      <a className="skip" href="#home">Skip to content</a>
       <Navbar />
-      <main style={{ position: "relative", zIndex: 2 }}>
+      <main>
         <Hero />
-        <About />
-        <Skills />
         <Projects />
+        <Skills />
         <Education />
-        <Achievements />
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
