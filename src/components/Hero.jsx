@@ -6,10 +6,12 @@ export default function Hero() {
 
   return (
     <section id="home" className="wrap hero">
+      <div className="hero-copy">
+      <p className="hero-kicker">Computer Science · AI &amp; ML</p>
       <h1>
         Sujitha R.
         <br />
-        I make useful things.
+        Building and learning with technology.
       </h1>
       <p className="lead">
         A second-year Computer Science student building with Python and the web.
@@ -21,6 +23,7 @@ export default function Hero() {
         <a className="more" href={`mailto:${SOCIALS.email}`}>
           Email me
         </a>
+      </div>
       </div>
       <div className="portrait">
         {ok ? (
