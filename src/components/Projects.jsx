@@ -1,7 +1,7 @@
 import { WEB, PYTHON } from "../data.js";
 const concepts = [
-  ["01","Student Data Dashboard","Data analysis","Exploring student marks, averages and pass/fail patterns through clear visual summaries.",["Python","Data visualization"],"Runnable Python example","examples/student-dashboard/"],
-  ["02","House Price Prediction","Machine learning","Exploring how house size, room count and location can help estimate property prices.",["Python","Machine learning"],"Runnable formula example","examples/house-price-estimator/"],
+  ["01","Student Data Dashboard","Data analysis","Exploring student marks, averages and pass/fail patterns through clear visual summaries.",["Python","Data visualization"],"Runnable Python example","https://github.com/rsujitha812-svg/sujitharajan-protfolio/tree/main/examples/student-dashboard"],
+  ["02","House Price Prediction","Machine learning","Exploring how house size, room count and location can help estimate property prices.",["Python","Machine learning"],"Runnable formula example","https://github.com/rsujitha812-svg/sujitharajan-protfolio/tree/main/examples/house-price-estimator"],
   ["03","E-commerce Application","Web development","Exploring a simple shopping experience with product browsing and a clear user journey.",["Django","Web development"],"Application concept"]
 ];
 export default function Projects(){
