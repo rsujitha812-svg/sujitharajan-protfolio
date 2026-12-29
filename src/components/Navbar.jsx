@@ -65,7 +65,7 @@ export default function Navbar() {
               <a
                 key={id}
                 href={`#${id}`}
-                aria-current={active === id ? "true" : undefined}
+                aria-current={active === id ? "location" : undefined}
                 onClick={go}
               >
                 {label}
