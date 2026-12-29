@@ -6,7 +6,7 @@ export default function Education() {
       <h2>Education</h2>
       <ul className="rows">
         <li>
-          <h3>B.E. Computer Science and Engineering</h3>
+          <h3>B.E. Computer Science and Engineering (AI & ML)</h3>
           <p>Second year, ongoing</p>
         </li>
         {CERTS.map(([n, o]) => (
