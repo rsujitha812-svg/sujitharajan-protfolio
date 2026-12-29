@@ -28,10 +28,9 @@ export default function Hero() {
       <div className="portrait">
         {ok ? (
           <img
-            src="/sujitha.jpg"
+            src="/Sujitha%20r.jpg"
             alt="Sujitha R"
-            width="720"
-            height="960"
+            
             loading="eager"
             decoding="async"
             onError={() => setOk(false)}
