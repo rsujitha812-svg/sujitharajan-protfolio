@@ -9,19 +9,19 @@ export default function Hero() {
       <div className="hero-copy">
       <p className="hero-kicker">Computer Science · AI &amp; ML</p>
       <h1>
-        Sujitha R.
+        Hi, I’m Sujitha R.
         <br />
-        Building and learning with technology.
+        I build and learn with technology.
       </h1>
       <p className="lead">
-        A second-year Computer Science student building with Python and the web.
+        A second-year Computer Science and AI & ML student exploring Python, web development and practical projects.
       </p>
       <div className="actions">
         <a className="btn" href="#work">
-          See my work
+          Explore my work
         </a>
         <a className="more" href={`mailto:${SOCIALS.email}`}>
-          Email me
+          Get in touch
         </a>
       </div>
       </div>
