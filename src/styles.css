@@ -563,3 +563,18 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .tile { transition: none; }
 }
+
+/* Final hero alignment: keep portrait visible without source letterboxing. */
+.hero { align-items: center; }
+.hero-copy { min-width: 0; }
+.hero .portrait { overflow: hidden; background: var(--soft); }
+.hero .portrait img {
+  object-fit: cover;
+  object-position: 50% 76%;
+  transform: none;
+  animation: none !important;
+}
+.hero h1 { overflow-wrap: normal; }
+@media (max-width: 720px) {
+  .hero .portrait { aspect-ratio: 4 / 5; }
+}
