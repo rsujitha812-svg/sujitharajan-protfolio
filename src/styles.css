@@ -578,3 +578,32 @@ footer {
 @media (max-width: 720px) {
   .hero .portrait { aspect-ratio: 4 / 5; }
 }
+
+/* Editorial portfolio system */
+:root { --pad: clamp(22px,5vw,48px); --section: clamp(72px,10vw,128px); }
+.wrap { max-width: 1240px; }
+.topbar { border-bottom: 1px solid var(--line); }
+.brand { font-size: 1.15rem; font-weight: 750; }
+.hero { min-height: auto; padding-block: clamp(56px,8vw,104px) clamp(64px,9vw,112px); gap: clamp(40px,8vw,100px); }
+.hero h1 { max-width: 13ch; font-size: clamp(2.8rem,5.4vw,5.1rem); line-height: 1.02; }
+.hero .portrait { max-width: 390px; border-radius: 20px; }
+.hero .portrait img { object-position: 50% 77%; }
+.hero-kicker { font-size: .72rem; letter-spacing: .17em; }
+.section-intro { color: var(--mute); max-width: 42rem; margin-top: -16px; margin-bottom: 36px; }
+.concept-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.concept-card { display:flex; flex-direction:column; gap:16px; min-height:300px; padding:26px; border:1px solid var(--line); border-radius:20px; background:var(--soft); }
+.concept-card h3 { font-size:clamp(1.35rem,2.2vw,1.8rem); }
+.concept-card p { color:var(--mute); font-size:.98rem; }
+.concept-top { display:flex; justify-content:space-between; gap:10px; color:var(--blue); font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; }
+.concept-tags { display:flex; flex-wrap:wrap; gap:7px; }
+.concept-tags span { border:1px solid var(--line); border-radius:99px; padding:5px 10px; font-size:.75rem; }
+.concept-status { margin-top:auto; color:var(--mute); font-size:.78rem; }
+.project-archive { margin-top:30px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:20px 0; }
+.project-archive summary { cursor:pointer; font-weight:650; display:flex; justify-content:space-between; gap:12px; }
+.project-archive > p { margin:16px 0; color:var(--mute); }
+.project-archive ul { list-style:none; display:grid; gap:12px; }
+.project-archive li { display:grid; grid-template-columns:1fr 2fr; gap:12px; }
+.project-archive li span { color:var(--mute); }
+#contact .lead { margin-inline:auto; }
+@media (max-width:850px) { .concept-grid { grid-template-columns:1fr; } .concept-card { min-height:0; } }
+@media (max-width:720px) { .hero { padding-block:52px 72px; } .hero .portrait { width:min(100%,360px); } .project-archive li { grid-template-columns:1fr; } }
