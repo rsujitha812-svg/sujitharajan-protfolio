@@ -5,13 +5,14 @@ import { WEB, PYTHON } from "../data.js";
 export default function Projects() {
   return (
     <section id="work" className="wrap block">
-      <h2>Small apps. Try them now.</h2>
+      <p className="hero-kicker">Selected work</p>
+      <h2>Projects &amp; experiments.</h2>
       <div className="cards">
         {WEB.map((project) => (
           <ProjectCard key={project.name} {...project} />
         ))}
       </div>
-      <h2 className="sub">And some Python for the terminal.</h2>
+      <h2 className="sub">Python projects for the terminal.</h2>
       <ul className="rows">
         {PYTHON.map(({ name, text, code }) => (
           <li key={name}>
