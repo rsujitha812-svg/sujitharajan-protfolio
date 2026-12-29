@@ -53,6 +53,13 @@ python examples/house-price-estimator/estimate.py --area 1000 --rooms 3
 
 See each example README for expected output and limitations.
 
+Run the standard-library unit tests:
+
+```bash
+python -m unittest discover -s examples -p 'test_*.py'
+```
+
+
 ## Structure
 
 ```text
