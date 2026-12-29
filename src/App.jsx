@@ -10,9 +10,9 @@ import "./styles.css";
 export default function App() {
   return (
     <>
-      <a className="skip" href="#home">Skip to content</a>
+      <a className="skip" href="#main-content">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex="-1">
         <Hero />
         <Projects />
         <Skills />
