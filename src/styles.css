@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
 
 :root {
   color-scheme: light dark;
@@ -36,7 +35,7 @@ html {
 body {
   background: var(--bg);
   color: var(--ink);
-  font: 400 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, Inter, system-ui, sans-serif;
+  font: 400 1.0625rem/1.55 system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -484,4 +483,35 @@ footer {
   border: 1px solid var(--line);
   text-decoration: none;
   font-weight: 500;
+}
+
+/* Portfolio visual refresh */
+:root {
+  --bg: #faf8f1; --soft: #eeeee4; --ink: #192d25;
+  --mute: #526459; --blue: #23533f; --on: #fff;
+  --line: #d6dbce; --radius: 24px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111c17; --soft: #1c2b23; --ink: #edf2e7;
+    --mute: #b1c0af; --blue: #a7d9a8; --on: #14281e;
+    --line: #34473a;
+  }
+}
+.wrap { max-width: 1120px; }
+.hero { text-align: left; display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(28px,6vw,72px); padding-block: clamp(48px,9vw,110px); }
+.hero h1 { font-size: clamp(2.6rem,6vw,5.3rem); }
+.hero .lead { margin: 22px 0 0; }
+.hero .actions { justify-content: flex-start; }
+.hero .portrait { width: 100%; margin: 0; max-width: 420px; border-radius: 46% 46% 22px 22px; }
+.hero-kicker { color: var(--blue); font-size: .8rem; letter-spacing: .14em; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; }
+.topbar { background: var(--bg); }
+.nav { min-height: 68px; }
+.brand { letter-spacing: -.04em; }
+.cards { gap: 20px; }
+.cards > *, .rows > li { border-radius: var(--radius); }
+.btn:hover { filter: none; opacity: .86; }
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero .portrait { max-width: 380px; margin: 12px auto 0; }
 }
